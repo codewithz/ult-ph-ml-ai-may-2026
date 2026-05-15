@@ -1,0 +1,6 @@
+# Ignore environment variable files
+# Prevent any .env files from being committed from any subfolder
+**/.env
+.env
+**/.env.*
+.env.*

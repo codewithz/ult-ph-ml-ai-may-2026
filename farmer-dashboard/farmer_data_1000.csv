@@ -1,0 +1,1001 @@
+FarmerNo,TobaccoType,FarmerName,BarangayName,Area
+F0001,Burley,Jose Reyes,San Miguel,1.2
+F0002,Native,Miguel Lopez,San Vicente,3.2
+F0003,Burley,Lucia Reyes,San Nicolas,2.7
+F0004,Native,Pedro Reyes,San Juan,2.3
+F0005,Burley,Paolo Cruz,San Roque,2.2
+F0006,Native,Paolo Cruz,San Miguel,3.6
+F0007,Burley,Liza Villanueva,San Juan,1.2
+F0008,Native,Liza Aquino,San Miguel,2.0
+F0009,Virginia,Lucia Villanueva,San Nicolas,3.2
+F0010,Virginia,Jose Dela Cruz,San Pedro,3.1
+F0011,Native,Liza Villanueva,San Miguel,2.5
+F0012,Native,Lucia Reyes,San Vicente,4.8
+F0013,Burley,Carmen Garcia,San Vicente,3.9
+F0014,Burley,Paolo Bautista,San Roque,1.0
+F0015,Native,Sofia Dela Cruz,San Nicolas,1.3
+F0016,Burley,Lucia Navarro,San Pedro,3.7
+F0017,Burley,Andres Mendoza,San Roque,4.9
+F0018,Virginia,Pedro Aquino,San Vicente,1.8
+F0019,Virginia,Miguel Lopez,San Antonio,4.2
+F0020,Burley,Carlos Navarro,Bagumbayan,4.2
+F0021,Burley,Sofia Cruz,San Vicente,2.8
+F0022,Burley,Juan Dela Cruz,San Vicente,2.5
+F0023,Native,Ramon Reyes,San Juan,2.8
+F0024,Burley,Ramon Villanueva,San Vicente,4.8
+F0025,Virginia,Carlos Aquino,San Vicente,1.5
+F0026,Burley,Carmen Mendoza,San Roque,4.1
+F0027,Virginia,Teresa Villanueva,San Antonio,2.6
+F0028,Burley,Paolo Torres,San Pedro,1.2
+F0029,Virginia,Ramon Domingo,San Juan,3.2
+F0030,Virginia,Carlos Garcia,San Isidro,3.2
+F0031,Burley,Carlos Torres,San Roque,1.4
+F0032,Virginia,Liza Dela Cruz,Sta. Barbara,3.7
+F0033,Burley,Juan Flores,San Juan,4.8
+F0034,Burley,Jose Domingo,San Roque,2.0
+F0035,Virginia,Maria Reyes,San Vicente,3.4
+F0036,Native,Ana Dela Cruz,San Pedro,3.8
+F0037,Virginia,Maria Domingo,Bagumbayan,2.0
+F0038,Native,Jose Santos,San Roque,1.7
+F0039,Virginia,Carmen Aquino,San Roque,3.7
+F0040,Native,Juan Mendoza,San Roque,2.2
+F0041,Native,Jose Bautista,San Vicente,4.5
+F0042,Virginia,Pedro Dela Cruz,San Roque,4.3
+F0043,Virginia,Liza Castro,San Roque,3.0
+F0044,Native,Andres Flores,San Juan,1.8
+F0045,Virginia,Carlos Garcia,San Pedro,2.7
+F0046,Virginia,Andres Reyes,San Antonio,3.0
+F0047,Native,Ramon Garcia,San Pedro,4.8
+F0048,Native,Elena Villanueva,San Juan,3.1
+F0049,Burley,Ana Dela Cruz,San Vicente,4.9
+F0050,Virginia,Elena Castro,San Roque,2.5
+F0051,Burley,Pedro Cruz,Sta. Barbara,3.4
+F0052,Burley,Carlos Villanueva,San Vicente,4.3
+F0053,Native,Sofia Bautista,San Isidro,1.8
+F0054,Burley,Ana Castro,Bagumbayan,1.5
+F0055,Virginia,Carlos Garcia,Bagumbayan,3.2
+F0056,Virginia,Andres Castro,San Antonio,3.6
+F0057,Virginia,Sofia Mendoza,Bagumbayan,1.6
+F0058,Virginia,Miguel Bautista,San Vicente,1.6
+F0059,Native,Teresa Villanueva,San Juan,2.5
+F0060,Burley,Maria Dela Cruz,San Vicente,4.2
+F0061,Native,Ana Aquino,San Vicente,1.9
+F0062,Native,Miguel Mendoza,San Pedro,3.2
+F0063,Burley,Miguel Navarro,San Isidro,2.8
+F0064,Virginia,Miguel Navarro,Bagumbayan,1.0
+F0065,Burley,Teresa Cruz,San Juan,4.4
+F0066,Virginia,Maria Castro,San Nicolas,1.7
+F0067,Virginia,Juan Torres,Sta. Barbara,3.3
+F0068,Native,Lucia Mendoza,San Pedro,4.0
+F0069,Burley,Paolo Torres,San Juan,4.3
+F0070,Burley,Lucia Cruz,San Roque,1.2
+F0071,Burley,Pedro Lopez,San Isidro,2.4
+F0072,Native,Ramon Torres,Bagumbayan,3.1
+F0073,Virginia,Carlos Ramos,San Vicente,3.2
+F0074,Virginia,Teresa Domingo,Bagumbayan,2.9
+F0075,Burley,Sofia Domingo,Bagumbayan,1.8
+F0076,Virginia,Ana Ramos,Bagumbayan,1.1
+F0077,Burley,Sofia Domingo,Sta. Barbara,2.8
+F0078,Burley,Sofia Flores,San Juan,3.5
+F0079,Virginia,Miguel Mendoza,San Isidro,3.5
+F0080,Native,Teresa Torres,Bagumbayan,4.9
+F0081,Native,Miguel Navarro,San Vicente,4.2
+F0082,Native,Elena Ramos,San Juan,3.3
+F0083,Burley,Liza Aquino,San Isidro,1.1
+F0084,Virginia,Pedro Flores,San Roque,4.4
+F0085,Virginia,Carlos Flores,San Antonio,1.1
+F0086,Native,Elena Mendoza,San Pedro,1.1
+F0087,Virginia,Miguel Torres,San Roque,3.5
+F0088,Burley,Carlos Castro,San Miguel,2.1
+F0089,Virginia,Carmen Castro,Bagumbayan,4.1
+F0090,Burley,Paolo Navarro,Sta. Barbara,4.1
+F0091,Native,Carlos Cruz,Sta. Barbara,1.3
+F0092,Native,Maria Torres,San Vicente,2.3
+F0093,Native,Lucia Torres,San Juan,1.6
+F0094,Native,Ana Navarro,San Roque,4.3
+F0095,Burley,Maria Bautista,San Miguel,1.4
+F0096,Native,Juan Cruz,San Miguel,4.7
+F0097,Virginia,Carlos Flores,San Antonio,3.8
+F0098,Native,Teresa Dela Cruz,San Isidro,3.0
+F0099,Burley,Elena Aquino,San Isidro,1.2
+F0100,Virginia,Elena Mendoza,San Nicolas,5.0
+F0101,Virginia,Jose Flores,San Antonio,3.0
+F0102,Burley,Liza Navarro,San Vicente,3.3
+F0103,Virginia,Sofia Navarro,San Roque,2.8
+F0104,Burley,Lucia Santos,Bagumbayan,2.3
+F0105,Virginia,Pedro Santos,San Miguel,1.5
+F0106,Virginia,Liza Torres,San Pedro,4.3
+F0107,Virginia,Carlos Torres,San Pedro,1.2
+F0108,Native,Sofia Garcia,San Isidro,2.8
+F0109,Virginia,Maria Lopez,Bagumbayan,2.8
+F0110,Virginia,Carlos Aquino,Bagumbayan,1.7
+F0111,Burley,Pedro Reyes,San Isidro,3.4
+F0112,Virginia,Miguel Flores,San Roque,3.4
+F0113,Native,Lucia Lopez,San Miguel,1.6
+F0114,Virginia,Jose Mendoza,San Pedro,4.5
+F0115,Native,Andres Navarro,San Roque,4.7
+F0116,Native,Paolo Castro,Bagumbayan,3.3
+F0117,Native,Andres Lopez,Sta. Barbara,3.9
+F0118,Native,Paolo Torres,San Isidro,1.6
+F0119,Virginia,Miguel Torres,San Antonio,3.1
+F0120,Native,Maria Cruz,San Roque,4.0
+F0121,Native,Ana Dela Cruz,San Vicente,4.6
+F0122,Native,Carlos Cruz,Bagumbayan,3.0
+F0123,Native,Paolo Domingo,San Juan,2.8
+F0124,Burley,Maria Dela Cruz,Sta. Barbara,1.6
+F0125,Native,Ana Navarro,San Roque,3.7
+F0126,Native,Carmen Santos,San Pedro,3.1
+F0127,Virginia,Teresa Torres,San Juan,3.3
+F0128,Burley,Ramon Garcia,San Miguel,1.9
+F0129,Native,Andres Torres,San Juan,4.2
+F0130,Native,Pedro Mendoza,San Pedro,3.9
+F0131,Burley,Maria Domingo,San Miguel,1.5
+F0132,Native,Miguel Lopez,San Juan,2.8
+F0133,Burley,Miguel Bautista,San Nicolas,2.0
+F0134,Virginia,Andres Villanueva,San Nicolas,1.9
+F0135,Virginia,Liza Aquino,San Juan,2.4
+F0136,Burley,Maria Santos,San Juan,2.7
+F0137,Native,Elena Lopez,San Pedro,4.0
+F0138,Virginia,Miguel Villanueva,San Antonio,2.0
+F0139,Native,Elena Santos,San Pedro,1.4
+F0140,Burley,Maria Torres,San Vicente,4.5
+F0141,Virginia,Andres Castro,San Miguel,2.9
+F0142,Virginia,Ramon Castro,Sta. Barbara,4.9
+F0143,Virginia,Carmen Mendoza,San Miguel,3.1
+F0144,Virginia,Jose Flores,San Roque,3.8
+F0145,Virginia,Pedro Domingo,San Roque,2.8
+F0146,Native,Carmen Torres,San Pedro,4.9
+F0147,Native,Jose Bautista,San Juan,1.0
+F0148,Native,Liza Aquino,Sta. Barbara,4.1
+F0149,Native,Liza Dela Cruz,San Miguel,1.5
+F0150,Virginia,Ramon Villanueva,San Isidro,4.8
+F0151,Burley,Teresa Flores,San Miguel,4.3
+F0152,Burley,Liza Garcia,San Vicente,3.3
+F0153,Virginia,Ramon Torres,San Miguel,3.7
+F0154,Native,Liza Garcia,San Nicolas,3.9
+F0155,Burley,Juan Aquino,San Miguel,1.8
+F0156,Native,Paolo Cruz,San Isidro,2.5
+F0157,Native,Lucia Villanueva,San Antonio,2.1
+F0158,Virginia,Carmen Santos,Bagumbayan,2.2
+F0159,Virginia,Paolo Lopez,San Nicolas,5.0
+F0160,Virginia,Miguel Castro,San Nicolas,3.7
+F0161,Burley,Carlos Domingo,San Isidro,3.4
+F0162,Virginia,Pedro Lopez,San Nicolas,3.0
+F0163,Native,Sofia Bautista,San Nicolas,1.8
+F0164,Native,Carmen Garcia,San Isidro,3.6
+F0165,Burley,Lucia Mendoza,San Vicente,4.5
+F0166,Burley,Juan Aquino,San Isidro,4.0
+F0167,Native,Teresa Dela Cruz,San Pedro,3.9
+F0168,Burley,Maria Mendoza,San Roque,2.1
+F0169,Virginia,Carmen Cruz,Sta. Barbara,4.6
+F0170,Native,Miguel Dela Cruz,San Pedro,2.7
+F0171,Virginia,Lucia Cruz,San Pedro,1.4
+F0172,Virginia,Elena Garcia,San Juan,2.3
+F0173,Burley,Juan Castro,Bagumbayan,2.0
+F0174,Virginia,Pedro Torres,San Nicolas,5.0
+F0175,Burley,Lucia Domingo,San Nicolas,3.4
+F0176,Virginia,Teresa Villanueva,Sta. Barbara,3.5
+F0177,Native,Carmen Domingo,San Nicolas,1.9
+F0178,Native,Ramon Reyes,San Isidro,4.5
+F0179,Native,Teresa Cruz,San Vicente,1.8
+F0180,Native,Lucia Aquino,San Roque,4.5
+F0181,Native,Maria Reyes,San Miguel,2.4
+F0182,Virginia,Ramon Castro,San Pedro,1.3
+F0183,Burley,Maria Castro,San Vicente,4.1
+F0184,Burley,Miguel Lopez,San Pedro,2.2
+F0185,Virginia,Ramon Bautista,San Nicolas,2.8
+F0186,Native,Liza Navarro,San Vicente,2.2
+F0187,Virginia,Andres Navarro,San Isidro,3.3
+F0188,Native,Miguel Cruz,San Nicolas,2.0
+F0189,Burley,Teresa Mendoza,San Antonio,4.8
+F0190,Native,Miguel Ramos,San Miguel,3.8
+F0191,Virginia,Andres Reyes,San Juan,2.3
+F0192,Virginia,Elena Santos,San Vicente,4.3
+F0193,Native,Elena Mendoza,Bagumbayan,2.4
+F0194,Burley,Lucia Lopez,San Antonio,4.9
+F0195,Virginia,Juan Torres,Bagumbayan,2.6
+F0196,Native,Sofia Lopez,San Roque,5.0
+F0197,Native,Maria Reyes,Bagumbayan,4.9
+F0198,Native,Carmen Navarro,San Nicolas,1.9
+F0199,Burley,Carmen Lopez,San Nicolas,1.7
+F0200,Virginia,Jose Bautista,San Isidro,2.0
+F0201,Virginia,Ana Bautista,Bagumbayan,3.5
+F0202,Virginia,Liza Dela Cruz,San Vicente,2.9
+F0203,Virginia,Carlos Torres,San Miguel,3.2
+F0204,Native,Miguel Torres,San Pedro,3.0
+F0205,Native,Jose Lopez,San Pedro,3.8
+F0206,Virginia,Elena Garcia,San Juan,3.1
+F0207,Burley,Lucia Bautista,San Nicolas,4.6
+F0208,Burley,Carmen Lopez,Bagumbayan,4.3
+F0209,Burley,Juan Villanueva,San Juan,3.5
+F0210,Burley,Lucia Aquino,San Pedro,1.4
+F0211,Burley,Lucia Bautista,San Pedro,1.4
+F0212,Virginia,Lucia Villanueva,San Isidro,4.1
+F0213,Virginia,Carmen Lopez,San Miguel,3.1
+F0214,Native,Juan Villanueva,San Isidro,2.4
+F0215,Native,Paolo Mendoza,San Juan,1.8
+F0216,Native,Maria Reyes,San Isidro,1.1
+F0217,Virginia,Jose Castro,San Vicente,1.1
+F0218,Native,Jose Cruz,San Nicolas,4.4
+F0219,Burley,Lucia Cruz,Sta. Barbara,1.8
+F0220,Native,Maria Cruz,San Miguel,2.1
+F0221,Burley,Pedro Dela Cruz,San Roque,4.2
+F0222,Burley,Teresa Castro,San Miguel,1.9
+F0223,Burley,Lucia Navarro,San Roque,2.4
+F0224,Native,Maria Ramos,Bagumbayan,3.7
+F0225,Native,Jose Navarro,San Pedro,2.1
+F0226,Burley,Ramon Castro,San Vicente,2.1
+F0227,Burley,Carlos Mendoza,San Miguel,3.1
+F0228,Burley,Lucia Navarro,San Nicolas,1.1
+F0229,Burley,Teresa Mendoza,Bagumbayan,2.3
+F0230,Native,Ana Reyes,San Miguel,1.9
+F0231,Burley,Miguel Domingo,San Vicente,1.0
+F0232,Burley,Lucia Flores,Bagumbayan,3.3
+F0233,Burley,Carlos Domingo,Bagumbayan,4.9
+F0234,Native,Carlos Mendoza,Bagumbayan,3.2
+F0235,Native,Sofia Domingo,Sta. Barbara,2.6
+F0236,Native,Ana Torres,San Juan,3.9
+F0237,Virginia,Carlos Cruz,San Vicente,4.4
+F0238,Virginia,Lucia Torres,San Nicolas,1.9
+F0239,Native,Elena Villanueva,San Antonio,4.0
+F0240,Burley,Liza Aquino,San Roque,2.4
+F0241,Native,Juan Dela Cruz,San Antonio,4.4
+F0242,Native,Pedro Garcia,San Roque,4.3
+F0243,Native,Elena Mendoza,San Antonio,4.7
+F0244,Native,Elena Torres,San Antonio,3.6
+F0245,Native,Miguel Castro,San Juan,2.9
+F0246,Burley,Paolo Ramos,San Miguel,4.9
+F0247,Native,Andres Santos,San Isidro,4.8
+F0248,Virginia,Pedro Mendoza,San Isidro,2.6
+F0249,Burley,Andres Santos,San Antonio,4.8
+F0250,Burley,Jose Domingo,San Vicente,2.9
+F0251,Virginia,Jose Cruz,Sta. Barbara,1.9
+F0252,Virginia,Lucia Dela Cruz,San Pedro,3.3
+F0253,Native,Juan Ramos,San Isidro,2.2
+F0254,Virginia,Juan Flores,San Isidro,1.7
+F0255,Virginia,Carlos Bautista,Sta. Barbara,3.7
+F0256,Burley,Elena Villanueva,Sta. Barbara,3.3
+F0257,Virginia,Andres Flores,San Nicolas,2.7
+F0258,Virginia,Lucia Santos,San Isidro,2.8
+F0259,Virginia,Elena Torres,San Antonio,1.6
+F0260,Virginia,Juan Cruz,Bagumbayan,1.0
+F0261,Virginia,Elena Aquino,San Pedro,3.5
+F0262,Virginia,Pedro Reyes,San Isidro,4.8
+F0263,Virginia,Carlos Castro,San Antonio,1.9
+F0264,Burley,Lucia Garcia,Sta. Barbara,2.7
+F0265,Burley,Teresa Domingo,San Antonio,3.4
+F0266,Native,Miguel Bautista,San Antonio,4.1
+F0267,Virginia,Sofia Garcia,Bagumbayan,1.4
+F0268,Burley,Ramon Reyes,San Nicolas,3.4
+F0269,Virginia,Elena Santos,Sta. Barbara,4.0
+F0270,Virginia,Elena Garcia,San Isidro,3.3
+F0271,Native,Liza Garcia,San Pedro,4.4
+F0272,Burley,Carmen Dela Cruz,San Pedro,2.4
+F0273,Native,Jose Lopez,San Juan,3.4
+F0274,Native,Pedro Reyes,Sta. Barbara,1.5
+F0275,Native,Liza Garcia,San Juan,1.9
+F0276,Virginia,Elena Santos,San Nicolas,2.3
+F0277,Burley,Teresa Mendoza,San Antonio,3.6
+F0278,Burley,Ana Villanueva,San Nicolas,3.2
+F0279,Native,Pedro Lopez,San Pedro,2.1
+F0280,Native,Paolo Flores,San Juan,4.7
+F0281,Native,Carmen Domingo,San Vicente,1.3
+F0282,Native,Juan Dela Cruz,San Juan,2.2
+F0283,Burley,Sofia Villanueva,San Roque,4.3
+F0284,Burley,Carlos Cruz,Sta. Barbara,3.1
+F0285,Native,Jose Dela Cruz,San Miguel,2.2
+F0286,Virginia,Juan Aquino,San Isidro,4.4
+F0287,Virginia,Pedro Aquino,San Miguel,4.1
+F0288,Burley,Pedro Domingo,San Pedro,3.6
+F0289,Burley,Carlos Mendoza,San Isidro,2.6
+F0290,Virginia,Teresa Navarro,San Juan,4.3
+F0291,Burley,Ramon Torres,San Vicente,1.4
+F0292,Native,Ramon Domingo,San Miguel,1.6
+F0293,Virginia,Andres Dela Cruz,San Miguel,2.4
+F0294,Virginia,Andres Flores,San Pedro,4.0
+F0295,Virginia,Jose Villanueva,San Pedro,1.3
+F0296,Burley,Ana Navarro,San Isidro,2.4
+F0297,Native,Pedro Bautista,San Antonio,1.9
+F0298,Virginia,Andres Domingo,Bagumbayan,4.1
+F0299,Virginia,Ana Ramos,Sta. Barbara,4.2
+F0300,Virginia,Teresa Cruz,San Vicente,2.3
+F0301,Burley,Carlos Bautista,San Vicente,2.1
+F0302,Virginia,Carmen Aquino,San Pedro,2.3
+F0303,Burley,Sofia Bautista,San Roque,4.1
+F0304,Burley,Sofia Lopez,Bagumbayan,4.3
+F0305,Burley,Jose Reyes,San Miguel,2.5
+F0306,Virginia,Andres Torres,Bagumbayan,4.9
+F0307,Native,Andres Lopez,San Miguel,3.7
+F0308,Native,Elena Ramos,Bagumbayan,1.5
+F0309,Native,Carmen Aquino,San Antonio,2.0
+F0310,Virginia,Miguel Reyes,Bagumbayan,4.6
+F0311,Burley,Ana Santos,Sta. Barbara,4.4
+F0312,Virginia,Lucia Domingo,San Nicolas,4.6
+F0313,Native,Elena Lopez,Sta. Barbara,4.9
+F0314,Burley,Jose Dela Cruz,Bagumbayan,1.2
+F0315,Virginia,Juan Cruz,San Vicente,1.4
+F0316,Native,Teresa Reyes,San Miguel,1.3
+F0317,Virginia,Pedro Lopez,San Pedro,3.6
+F0318,Virginia,Paolo Torres,San Isidro,4.7
+F0319,Native,Ana Dela Cruz,San Isidro,4.9
+F0320,Virginia,Liza Mendoza,San Juan,4.8
+F0321,Virginia,Ana Castro,San Antonio,4.3
+F0322,Native,Miguel Lopez,Sta. Barbara,4.4
+F0323,Native,Pedro Reyes,San Vicente,1.7
+F0324,Burley,Carmen Aquino,San Antonio,2.1
+F0325,Burley,Ana Torres,San Miguel,3.8
+F0326,Virginia,Miguel Ramos,Sta. Barbara,3.1
+F0327,Burley,Ana Flores,San Roque,2.7
+F0328,Burley,Carmen Aquino,San Juan,3.4
+F0329,Virginia,Elena Lopez,Sta. Barbara,4.3
+F0330,Virginia,Paolo Aquino,San Pedro,5.0
+F0331,Virginia,Sofia Domingo,San Nicolas,4.3
+F0332,Native,Jose Ramos,San Miguel,2.6
+F0333,Virginia,Ana Reyes,Sta. Barbara,4.8
+F0334,Virginia,Sofia Santos,San Vicente,2.4
+F0335,Virginia,Elena Navarro,San Roque,1.2
+F0336,Native,Maria Lopez,San Isidro,1.7
+F0337,Native,Miguel Torres,Sta. Barbara,4.8
+F0338,Native,Liza Aquino,San Isidro,4.6
+F0339,Virginia,Sofia Mendoza,San Pedro,4.7
+F0340,Virginia,Liza Torres,San Roque,1.6
+F0341,Native,Pedro Garcia,San Antonio,4.3
+F0342,Native,Liza Domingo,Sta. Barbara,3.2
+F0343,Virginia,Ramon Ramos,San Roque,4.4
+F0344,Burley,Carlos Bautista,San Nicolas,3.2
+F0345,Native,Ramon Aquino,San Pedro,2.4
+F0346,Virginia,Elena Bautista,San Vicente,1.6
+F0347,Native,Teresa Villanueva,San Antonio,2.3
+F0348,Native,Ana Villanueva,San Antonio,1.0
+F0349,Burley,Liza Bautista,San Pedro,2.7
+F0350,Virginia,Andres Cruz,San Vicente,1.4
+F0351,Burley,Elena Torres,San Isidro,1.7
+F0352,Burley,Ramon Dela Cruz,San Vicente,4.1
+F0353,Virginia,Pedro Navarro,San Vicente,2.4
+F0354,Native,Liza Navarro,Bagumbayan,2.3
+F0355,Native,Sofia Mendoza,San Nicolas,3.7
+F0356,Virginia,Teresa Lopez,San Pedro,3.6
+F0357,Native,Liza Domingo,San Miguel,3.7
+F0358,Burley,Lucia Garcia,San Isidro,2.6
+F0359,Burley,Liza Ramos,Sta. Barbara,2.4
+F0360,Virginia,Juan Navarro,San Pedro,1.7
+F0361,Native,Carlos Reyes,San Pedro,2.2
+F0362,Virginia,Lucia Bautista,San Isidro,4.6
+F0363,Virginia,Ramon Domingo,Sta. Barbara,4.0
+F0364,Native,Lucia Bautista,Sta. Barbara,2.6
+F0365,Native,Teresa Aquino,San Isidro,2.7
+F0366,Native,Elena Dela Cruz,San Roque,2.2
+F0367,Native,Ana Lopez,San Roque,4.8
+F0368,Native,Teresa Flores,San Roque,2.7
+F0369,Virginia,Liza Garcia,San Antonio,5.0
+F0370,Native,Paolo Santos,Bagumbayan,4.8
+F0371,Virginia,Miguel Torres,San Vicente,3.5
+F0372,Burley,Juan Mendoza,San Vicente,4.8
+F0373,Virginia,Pedro Cruz,San Isidro,1.3
+F0374,Burley,Pedro Santos,San Miguel,1.6
+F0375,Native,Miguel Santos,Bagumbayan,2.6
+F0376,Burley,Liza Dela Cruz,San Nicolas,1.0
+F0377,Burley,Teresa Domingo,Bagumbayan,1.5
+F0378,Native,Liza Lopez,San Miguel,1.8
+F0379,Burley,Pedro Lopez,San Miguel,4.4
+F0380,Virginia,Liza Cruz,San Isidro,2.5
+F0381,Native,Liza Santos,San Roque,3.6
+F0382,Native,Miguel Dela Cruz,San Miguel,3.3
+F0383,Native,Ana Dela Cruz,San Juan,3.7
+F0384,Burley,Liza Torres,San Antonio,2.8
+F0385,Native,Lucia Santos,San Nicolas,2.8
+F0386,Virginia,Sofia Villanueva,San Juan,4.2
+F0387,Burley,Paolo Aquino,Bagumbayan,4.5
+F0388,Native,Andres Flores,San Isidro,1.2
+F0389,Virginia,Liza Mendoza,San Roque,1.5
+F0390,Burley,Elena Bautista,San Roque,4.9
+F0391,Burley,Jose Aquino,San Pedro,4.1
+F0392,Virginia,Carmen Ramos,San Roque,2.1
+F0393,Virginia,Ramon Santos,Bagumbayan,2.1
+F0394,Native,Paolo Castro,San Pedro,3.3
+F0395,Virginia,Carlos Villanueva,San Nicolas,3.5
+F0396,Virginia,Teresa Villanueva,San Pedro,3.7
+F0397,Burley,Carlos Mendoza,San Pedro,4.1
+F0398,Native,Sofia Flores,San Pedro,3.2
+F0399,Native,Elena Reyes,San Pedro,3.4
+F0400,Native,Paolo Flores,San Isidro,4.6
+F0401,Burley,Carlos Torres,San Nicolas,4.0
+F0402,Virginia,Elena Dela Cruz,San Miguel,1.5
+F0403,Native,Ana Flores,San Miguel,1.6
+F0404,Burley,Sofia Aquino,San Pedro,4.5
+F0405,Virginia,Liza Cruz,San Miguel,3.6
+F0406,Native,Juan Villanueva,Bagumbayan,1.7
+F0407,Virginia,Pedro Cruz,San Miguel,2.0
+F0408,Native,Carlos Ramos,San Pedro,3.9
+F0409,Burley,Miguel Ramos,Bagumbayan,4.1
+F0410,Virginia,Elena Mendoza,San Pedro,2.2
+F0411,Native,Lucia Torres,San Roque,4.7
+F0412,Burley,Jose Santos,San Miguel,2.6
+F0413,Native,Pedro Flores,San Nicolas,4.7
+F0414,Native,Carlos Cruz,San Pedro,4.4
+F0415,Native,Miguel Reyes,San Roque,3.9
+F0416,Virginia,Carmen Reyes,Bagumbayan,4.6
+F0417,Virginia,Ramon Santos,Bagumbayan,3.7
+F0418,Virginia,Carlos Garcia,San Miguel,3.4
+F0419,Burley,Elena Reyes,Bagumbayan,2.5
+F0420,Burley,Miguel Ramos,Sta. Barbara,1.2
+F0421,Native,Liza Dela Cruz,San Juan,2.4
+F0422,Burley,Ana Garcia,San Pedro,1.5
+F0423,Burley,Juan Mendoza,San Miguel,1.3
+F0424,Burley,Carlos Domingo,San Isidro,4.5
+F0425,Virginia,Miguel Cruz,Bagumbayan,3.4
+F0426,Burley,Liza Santos,San Nicolas,4.4
+F0427,Burley,Carlos Dela Cruz,San Isidro,1.7
+F0428,Burley,Andres Mendoza,San Pedro,4.0
+F0429,Burley,Jose Ramos,San Roque,4.8
+F0430,Burley,Lucia Bautista,San Juan,4.0
+F0431,Virginia,Ramon Reyes,San Antonio,3.4
+F0432,Virginia,Carmen Garcia,Bagumbayan,1.4
+F0433,Native,Miguel Navarro,San Nicolas,2.5
+F0434,Native,Paolo Dela Cruz,San Roque,1.8
+F0435,Virginia,Liza Torres,San Isidro,3.7
+F0436,Native,Jose Castro,San Miguel,1.7
+F0437,Burley,Jose Flores,San Juan,1.6
+F0438,Virginia,Jose Aquino,Sta. Barbara,3.9
+F0439,Burley,Liza Torres,San Juan,4.5
+F0440,Virginia,Teresa Villanueva,San Roque,2.0
+F0441,Burley,Andres Lopez,San Roque,1.2
+F0442,Native,Maria Cruz,San Vicente,3.0
+F0443,Virginia,Carlos Aquino,San Roque,1.8
+F0444,Virginia,Jose Lopez,San Roque,2.4
+F0445,Virginia,Maria Garcia,San Nicolas,4.8
+F0446,Native,Carlos Dela Cruz,Bagumbayan,4.0
+F0447,Virginia,Carlos Castro,San Juan,4.0
+F0448,Burley,Maria Reyes,San Antonio,2.5
+F0449,Virginia,Teresa Navarro,San Nicolas,3.1
+F0450,Virginia,Ramon Aquino,Bagumbayan,3.2
+F0451,Burley,Pedro Ramos,San Antonio,2.5
+F0452,Native,Miguel Mendoza,San Antonio,3.6
+F0453,Burley,Carmen Garcia,San Vicente,1.5
+F0454,Native,Juan Flores,San Isidro,4.2
+F0455,Virginia,Paolo Lopez,San Juan,2.5
+F0456,Native,Teresa Lopez,San Juan,1.2
+F0457,Virginia,Sofia Domingo,San Antonio,2.0
+F0458,Native,Lucia Domingo,San Nicolas,2.0
+F0459,Virginia,Carmen Cruz,San Juan,3.4
+F0460,Native,Ana Villanueva,San Juan,4.5
+F0461,Virginia,Miguel Reyes,Bagumbayan,1.8
+F0462,Burley,Elena Flores,San Nicolas,1.7
+F0463,Virginia,Ramon Torres,San Nicolas,2.5
+F0464,Native,Pedro Cruz,Sta. Barbara,3.8
+F0465,Native,Lucia Santos,San Juan,2.1
+F0466,Native,Ramon Santos,San Isidro,3.0
+F0467,Native,Teresa Mendoza,San Miguel,3.8
+F0468,Native,Andres Dela Cruz,San Juan,4.4
+F0469,Native,Liza Navarro,Sta. Barbara,4.2
+F0470,Virginia,Paolo Mendoza,San Pedro,3.8
+F0471,Burley,Liza Aquino,San Antonio,3.8
+F0472,Burley,Jose Castro,San Miguel,3.1
+F0473,Native,Andres Bautista,San Roque,4.4
+F0474,Virginia,Sofia Bautista,San Nicolas,3.8
+F0475,Burley,Paolo Cruz,San Vicente,4.5
+F0476,Native,Liza Garcia,San Roque,4.0
+F0477,Native,Pedro Lopez,San Miguel,3.6
+F0478,Virginia,Carmen Lopez,San Isidro,4.7
+F0479,Native,Andres Reyes,Bagumbayan,3.8
+F0480,Virginia,Juan Domingo,San Vicente,1.8
+F0481,Virginia,Pedro Lopez,San Isidro,4.9
+F0482,Burley,Jose Mendoza,San Roque,3.0
+F0483,Native,Lucia Domingo,Bagumbayan,4.3
+F0484,Virginia,Paolo Castro,Bagumbayan,4.5
+F0485,Virginia,Carmen Domingo,San Juan,1.2
+F0486,Burley,Teresa Aquino,San Nicolas,2.0
+F0487,Virginia,Paolo Domingo,San Miguel,4.6
+F0488,Virginia,Ramon Reyes,San Juan,4.3
+F0489,Native,Teresa Flores,San Pedro,2.2
+F0490,Virginia,Liza Flores,Sta. Barbara,1.6
+F0491,Native,Teresa Ramos,Sta. Barbara,2.0
+F0492,Virginia,Teresa Villanueva,Bagumbayan,4.7
+F0493,Burley,Ana Villanueva,San Nicolas,1.0
+F0494,Burley,Carlos Dela Cruz,San Miguel,3.5
+F0495,Virginia,Pedro Flores,San Miguel,1.1
+F0496,Virginia,Carmen Dela Cruz,San Roque,1.3
+F0497,Burley,Carlos Ramos,San Roque,1.3
+F0498,Native,Lucia Castro,San Vicente,4.8
+F0499,Burley,Miguel Flores,San Vicente,1.8
+F0500,Burley,Lucia Ramos,San Isidro,2.8
+F0501,Virginia,Carlos Villanueva,San Vicente,3.4
+F0502,Virginia,Pedro Dela Cruz,Sta. Barbara,3.5
+F0503,Native,Paolo Ramos,San Roque,4.3
+F0504,Virginia,Ana Castro,Bagumbayan,1.8
+F0505,Burley,Maria Santos,San Isidro,5.0
+F0506,Virginia,Elena Garcia,San Antonio,5.0
+F0507,Virginia,Andres Navarro,San Vicente,2.2
+F0508,Burley,Carmen Villanueva,San Miguel,4.9
+F0509,Virginia,Carmen Cruz,San Antonio,1.8
+F0510,Native,Juan Santos,Sta. Barbara,3.6
+F0511,Burley,Sofia Torres,San Roque,2.2
+F0512,Native,Ana Cruz,San Antonio,4.2
+F0513,Native,Elena Santos,San Roque,3.3
+F0514,Burley,Lucia Torres,San Pedro,2.4
+F0515,Virginia,Teresa Ramos,San Miguel,3.4
+F0516,Native,Andres Villanueva,San Juan,2.9
+F0517,Native,Jose Santos,Bagumbayan,2.4
+F0518,Native,Andres Domingo,Sta. Barbara,4.1
+F0519,Virginia,Ana Navarro,San Roque,4.0
+F0520,Virginia,Andres Torres,Sta. Barbara,4.8
+F0521,Burley,Pedro Flores,Bagumbayan,2.3
+F0522,Burley,Lucia Lopez,San Nicolas,3.6
+F0523,Virginia,Miguel Ramos,San Juan,3.0
+F0524,Burley,Juan Flores,San Juan,3.7
+F0525,Virginia,Andres Mendoza,Bagumbayan,3.0
+F0526,Native,Miguel Reyes,San Isidro,4.5
+F0527,Virginia,Maria Castro,San Miguel,4.0
+F0528,Native,Ana Cruz,San Juan,2.5
+F0529,Native,Juan Reyes,San Vicente,2.4
+F0530,Burley,Ramon Garcia,Sta. Barbara,3.5
+F0531,Burley,Juan Dela Cruz,San Vicente,4.5
+F0532,Burley,Carlos Navarro,Bagumbayan,1.9
+F0533,Burley,Paolo Flores,San Vicente,3.7
+F0534,Virginia,Andres Reyes,San Vicente,5.0
+F0535,Virginia,Carlos Villanueva,San Nicolas,3.2
+F0536,Virginia,Ana Navarro,San Isidro,4.2
+F0537,Burley,Sofia Castro,San Juan,2.5
+F0538,Virginia,Ana Garcia,San Miguel,2.2
+F0539,Virginia,Carlos Torres,San Vicente,2.5
+F0540,Native,Lucia Villanueva,San Juan,1.0
+F0541,Burley,Paolo Castro,San Vicente,2.5
+F0542,Native,Ana Domingo,San Pedro,3.6
+F0543,Virginia,Lucia Castro,Bagumbayan,5.0
+F0544,Burley,Miguel Reyes,San Vicente,3.2
+F0545,Burley,Paolo Lopez,San Nicolas,4.2
+F0546,Virginia,Juan Cruz,Sta. Barbara,1.3
+F0547,Virginia,Carmen Villanueva,San Nicolas,2.9
+F0548,Virginia,Sofia Aquino,San Roque,2.4
+F0549,Virginia,Elena Cruz,San Nicolas,2.3
+F0550,Burley,Jose Reyes,San Antonio,2.4
+F0551,Native,Paolo Garcia,Sta. Barbara,1.6
+F0552,Burley,Lucia Mendoza,San Pedro,3.5
+F0553,Native,Maria Cruz,San Juan,3.0
+F0554,Burley,Liza Castro,Sta. Barbara,2.8
+F0555,Burley,Jose Santos,San Roque,2.2
+F0556,Native,Sofia Castro,San Miguel,2.7
+F0557,Virginia,Juan Mendoza,San Isidro,3.7
+F0558,Burley,Teresa Cruz,San Juan,3.0
+F0559,Burley,Sofia Castro,Bagumbayan,4.0
+F0560,Virginia,Juan Mendoza,San Miguel,3.2
+F0561,Native,Carlos Castro,San Juan,4.1
+F0562,Native,Jose Domingo,San Pedro,1.8
+F0563,Native,Ramon Santos,San Isidro,2.2
+F0564,Native,Paolo Mendoza,San Juan,4.9
+F0565,Native,Teresa Torres,San Roque,3.3
+F0566,Virginia,Carmen Navarro,San Vicente,2.9
+F0567,Virginia,Juan Dela Cruz,San Pedro,4.6
+F0568,Burley,Sofia Cruz,San Nicolas,3.7
+F0569,Burley,Maria Bautista,San Isidro,2.6
+F0570,Burley,Carmen Bautista,San Roque,2.2
+F0571,Burley,Pedro Navarro,San Antonio,2.0
+F0572,Burley,Carlos Garcia,Sta. Barbara,1.6
+F0573,Native,Ana Cruz,San Juan,2.9
+F0574,Virginia,Paolo Domingo,San Miguel,1.6
+F0575,Burley,Ramon Dela Cruz,San Isidro,1.1
+F0576,Burley,Maria Lopez,San Nicolas,1.8
+F0577,Virginia,Carmen Cruz,San Pedro,1.7
+F0578,Burley,Juan Ramos,San Miguel,4.0
+F0579,Burley,Jose Garcia,San Miguel,1.8
+F0580,Native,Elena Mendoza,San Juan,1.2
+F0581,Native,Andres Navarro,San Juan,4.8
+F0582,Burley,Ramon Aquino,San Juan,1.1
+F0583,Burley,Sofia Aquino,Sta. Barbara,2.6
+F0584,Native,Sofia Ramos,San Roque,2.0
+F0585,Native,Maria Garcia,Bagumbayan,2.0
+F0586,Virginia,Sofia Bautista,San Roque,1.4
+F0587,Native,Liza Santos,Bagumbayan,1.2
+F0588,Virginia,Ramon Ramos,Sta. Barbara,4.7
+F0589,Native,Pedro Dela Cruz,San Miguel,4.3
+F0590,Burley,Paolo Reyes,Sta. Barbara,2.0
+F0591,Burley,Liza Dela Cruz,San Miguel,1.1
+F0592,Burley,Carlos Aquino,San Antonio,1.2
+F0593,Burley,Ramon Reyes,San Nicolas,1.7
+F0594,Native,Carmen Garcia,San Nicolas,1.4
+F0595,Native,Andres Torres,San Miguel,4.0
+F0596,Native,Pedro Domingo,San Vicente,3.8
+F0597,Burley,Elena Reyes,San Vicente,1.6
+F0598,Native,Liza Flores,Bagumbayan,3.4
+F0599,Burley,Maria Ramos,San Pedro,4.5
+F0600,Burley,Carmen Cruz,San Nicolas,1.6
+F0601,Burley,Elena Flores,San Miguel,1.2
+F0602,Burley,Ramon Bautista,San Pedro,2.4
+F0603,Native,Sofia Lopez,San Miguel,4.1
+F0604,Native,Lucia Flores,San Pedro,1.1
+F0605,Burley,Teresa Garcia,San Juan,5.0
+F0606,Native,Lucia Santos,San Miguel,3.8
+F0607,Burley,Maria Flores,San Roque,1.3
+F0608,Native,Carlos Torres,San Vicente,3.7
+F0609,Native,Juan Villanueva,Bagumbayan,4.2
+F0610,Burley,Elena Lopez,San Vicente,2.3
+F0611,Burley,Lucia Bautista,San Isidro,4.0
+F0612,Burley,Carmen Lopez,San Roque,1.5
+F0613,Virginia,Sofia Garcia,San Roque,4.6
+F0614,Burley,Pedro Torres,Bagumbayan,3.6
+F0615,Burley,Jose Aquino,San Roque,1.4
+F0616,Virginia,Miguel Ramos,San Juan,4.2
+F0617,Virginia,Miguel Aquino,Sta. Barbara,1.2
+F0618,Burley,Maria Bautista,San Pedro,2.4
+F0619,Virginia,Maria Ramos,San Nicolas,4.1
+F0620,Virginia,Lucia Cruz,San Roque,2.6
+F0621,Native,Sofia Santos,San Antonio,1.4
+F0622,Burley,Maria Garcia,San Isidro,3.1
+F0623,Virginia,Andres Mendoza,San Juan,2.0
+F0624,Virginia,Sofia Garcia,San Vicente,1.9
+F0625,Burley,Maria Aquino,Bagumbayan,1.5
+F0626,Native,Paolo Santos,San Miguel,1.7
+F0627,Native,Carmen Navarro,San Vicente,2.7
+F0628,Virginia,Liza Santos,Bagumbayan,2.3
+F0629,Burley,Sofia Torres,Sta. Barbara,3.7
+F0630,Native,Ana Castro,San Vicente,1.9
+F0631,Native,Teresa Bautista,San Vicente,2.6
+F0632,Burley,Jose Reyes,San Pedro,4.8
+F0633,Virginia,Andres Navarro,San Isidro,3.3
+F0634,Virginia,Maria Garcia,San Pedro,3.3
+F0635,Burley,Pedro Mendoza,San Vicente,2.2
+F0636,Virginia,Carmen Aquino,San Pedro,4.1
+F0637,Native,Maria Aquino,San Juan,3.2
+F0638,Virginia,Maria Torres,San Miguel,2.5
+F0639,Native,Andres Dela Cruz,San Pedro,3.9
+F0640,Burley,Carmen Villanueva,San Juan,4.4
+F0641,Native,Ana Garcia,San Isidro,3.5
+F0642,Native,Pedro Garcia,San Miguel,1.2
+F0643,Native,Ramon Flores,San Juan,2.1
+F0644,Virginia,Pedro Santos,San Antonio,2.7
+F0645,Virginia,Jose Aquino,San Roque,1.5
+F0646,Native,Maria Torres,San Vicente,2.2
+F0647,Virginia,Lucia Garcia,San Miguel,1.0
+F0648,Virginia,Juan Flores,San Antonio,4.1
+F0649,Native,Carlos Mendoza,San Antonio,2.6
+F0650,Burley,Liza Reyes,San Pedro,4.6
+F0651,Burley,Paolo Domingo,San Vicente,1.4
+F0652,Burley,Carlos Bautista,Bagumbayan,3.4
+F0653,Burley,Elena Torres,San Juan,3.1
+F0654,Burley,Juan Ramos,San Juan,2.9
+F0655,Burley,Paolo Torres,San Juan,3.4
+F0656,Burley,Jose Villanueva,San Nicolas,2.9
+F0657,Native,Andres Bautista,San Isidro,4.3
+F0658,Burley,Carlos Castro,San Roque,2.9
+F0659,Burley,Liza Aquino,San Miguel,4.7
+F0660,Burley,Miguel Mendoza,San Antonio,3.0
+F0661,Virginia,Sofia Aquino,San Miguel,4.2
+F0662,Burley,Miguel Ramos,San Roque,2.2
+F0663,Virginia,Elena Villanueva,San Isidro,4.9
+F0664,Native,Maria Garcia,San Juan,3.8
+F0665,Burley,Pedro Mendoza,San Roque,1.3
+F0666,Virginia,Jose Aquino,Bagumbayan,2.6
+F0667,Native,Sofia Garcia,San Pedro,1.1
+F0668,Native,Miguel Lopez,San Miguel,1.2
+F0669,Native,Maria Mendoza,San Nicolas,3.8
+F0670,Burley,Miguel Domingo,San Vicente,2.2
+F0671,Burley,Carmen Domingo,San Isidro,3.0
+F0672,Virginia,Sofia Villanueva,Sta. Barbara,3.4
+F0673,Virginia,Maria Castro,San Juan,1.3
+F0674,Native,Paolo Navarro,San Vicente,2.1
+F0675,Native,Ana Domingo,San Antonio,3.1
+F0676,Virginia,Carlos Cruz,San Roque,3.0
+F0677,Native,Lucia Reyes,San Isidro,4.8
+F0678,Native,Ana Lopez,San Antonio,4.9
+F0679,Virginia,Carlos Dela Cruz,San Antonio,2.9
+F0680,Native,Ramon Domingo,San Roque,4.1
+F0681,Native,Miguel Garcia,San Juan,1.3
+F0682,Virginia,Miguel Garcia,San Roque,1.3
+F0683,Virginia,Paolo Reyes,San Roque,1.8
+F0684,Virginia,Miguel Mendoza,San Vicente,1.3
+F0685,Native,Liza Flores,San Isidro,2.5
+F0686,Virginia,Carlos Reyes,San Isidro,2.5
+F0687,Virginia,Lucia Santos,San Nicolas,4.0
+F0688,Virginia,Maria Castro,Bagumbayan,3.3
+F0689,Native,Sofia Lopez,San Miguel,2.1
+F0690,Burley,Carlos Flores,San Vicente,4.8
+F0691,Native,Paolo Santos,San Miguel,4.5
+F0692,Native,Carmen Villanueva,Bagumbayan,2.4
+F0693,Virginia,Andres Mendoza,San Roque,4.2
+F0694,Virginia,Andres Castro,San Isidro,1.4
+F0695,Burley,Juan Torres,Sta. Barbara,3.2
+F0696,Burley,Maria Castro,San Vicente,4.8
+F0697,Burley,Sofia Dela Cruz,San Isidro,2.2
+F0698,Burley,Juan Cruz,Sta. Barbara,1.2
+F0699,Burley,Teresa Navarro,San Nicolas,2.2
+F0700,Virginia,Jose Mendoza,San Miguel,1.5
+F0701,Virginia,Ramon Villanueva,Sta. Barbara,2.8
+F0702,Virginia,Juan Flores,San Miguel,2.8
+F0703,Native,Paolo Bautista,San Pedro,2.7
+F0704,Burley,Maria Navarro,San Miguel,4.5
+F0705,Burley,Carmen Aquino,San Miguel,4.3
+F0706,Burley,Liza Mendoza,Sta. Barbara,2.1
+F0707,Virginia,Ramon Garcia,San Roque,2.2
+F0708,Native,Jose Castro,San Juan,1.9
+F0709,Burley,Maria Garcia,Sta. Barbara,1.0
+F0710,Native,Carmen Cruz,San Miguel,4.6
+F0711,Virginia,Maria Mendoza,San Antonio,1.5
+F0712,Native,Teresa Aquino,San Antonio,4.5
+F0713,Virginia,Ana Santos,San Juan,4.9
+F0714,Native,Maria Bautista,San Vicente,3.2
+F0715,Native,Carmen Reyes,San Roque,4.0
+F0716,Burley,Juan Garcia,San Roque,1.6
+F0717,Burley,Paolo Domingo,San Nicolas,3.7
+F0718,Virginia,Andres Mendoza,Sta. Barbara,3.8
+F0719,Virginia,Andres Flores,San Vicente,4.2
+F0720,Native,Ana Dela Cruz,San Antonio,1.2
+F0721,Burley,Elena Domingo,San Vicente,1.6
+F0722,Native,Ramon Flores,San Nicolas,4.8
+F0723,Native,Sofia Bautista,San Roque,2.7
+F0724,Virginia,Lucia Mendoza,Bagumbayan,3.7
+F0725,Virginia,Elena Ramos,Bagumbayan,2.7
+F0726,Virginia,Sofia Ramos,San Isidro,3.3
+F0727,Native,Juan Torres,San Miguel,4.2
+F0728,Burley,Liza Cruz,San Isidro,4.7
+F0729,Burley,Pedro Mendoza,San Isidro,3.1
+F0730,Burley,Carmen Dela Cruz,San Miguel,3.0
+F0731,Virginia,Miguel Torres,San Juan,2.3
+F0732,Virginia,Sofia Villanueva,San Isidro,2.4
+F0733,Virginia,Pedro Domingo,San Isidro,2.4
+F0734,Native,Maria Villanueva,San Miguel,1.4
+F0735,Virginia,Juan Domingo,San Isidro,4.5
+F0736,Burley,Paolo Domingo,San Isidro,3.9
+F0737,Burley,Liza Navarro,Bagumbayan,3.5
+F0738,Virginia,Ramon Cruz,San Vicente,2.5
+F0739,Virginia,Carlos Domingo,San Antonio,4.7
+F0740,Burley,Andres Dela Cruz,San Nicolas,2.0
+F0741,Virginia,Juan Navarro,San Isidro,4.3
+F0742,Native,Carmen Torres,San Miguel,5.0
+F0743,Native,Elena Flores,San Miguel,2.2
+F0744,Native,Juan Torres,San Isidro,4.8
+F0745,Virginia,Ana Ramos,Bagumbayan,4.8
+F0746,Native,Elena Garcia,San Isidro,2.3
+F0747,Native,Miguel Domingo,San Vicente,1.5
+F0748,Virginia,Lucia Aquino,Bagumbayan,1.1
+F0749,Native,Jose Dela Cruz,San Miguel,3.3
+F0750,Native,Sofia Santos,San Miguel,4.2
+F0751,Virginia,Ramon Reyes,San Miguel,5.0
+F0752,Virginia,Teresa Villanueva,San Vicente,1.7
+F0753,Virginia,Carmen Bautista,San Antonio,1.0
+F0754,Burley,Sofia Navarro,San Pedro,3.8
+F0755,Native,Juan Dela Cruz,San Pedro,2.0
+F0756,Native,Jose Flores,San Vicente,4.1
+F0757,Burley,Miguel Aquino,San Vicente,4.2
+F0758,Virginia,Jose Domingo,San Pedro,3.1
+F0759,Native,Ana Aquino,San Roque,2.3
+F0760,Native,Liza Flores,Sta. Barbara,4.5
+F0761,Native,Miguel Flores,San Pedro,1.1
+F0762,Virginia,Carlos Flores,San Miguel,4.8
+F0763,Native,Paolo Domingo,San Antonio,3.3
+F0764,Burley,Sofia Aquino,San Nicolas,1.7
+F0765,Virginia,Maria Santos,San Miguel,4.9
+F0766,Native,Pedro Aquino,San Antonio,3.7
+F0767,Burley,Carmen Castro,San Isidro,4.9
+F0768,Native,Pedro Cruz,Sta. Barbara,4.4
+F0769,Virginia,Juan Bautista,San Roque,4.0
+F0770,Virginia,Liza Garcia,San Miguel,3.5
+F0771,Native,Carmen Dela Cruz,San Vicente,4.8
+F0772,Burley,Jose Garcia,San Juan,4.9
+F0773,Burley,Elena Dela Cruz,San Roque,3.6
+F0774,Virginia,Liza Castro,Sta. Barbara,1.5
+F0775,Native,Sofia Aquino,San Roque,1.9
+F0776,Burley,Maria Lopez,San Nicolas,2.9
+F0777,Virginia,Teresa Domingo,San Isidro,1.0
+F0778,Burley,Ramon Cruz,San Nicolas,2.4
+F0779,Native,Elena Torres,Bagumbayan,2.3
+F0780,Virginia,Paolo Castro,San Miguel,1.2
+F0781,Virginia,Juan Castro,San Isidro,3.3
+F0782,Burley,Jose Navarro,San Antonio,3.6
+F0783,Native,Carlos Mendoza,Bagumbayan,1.1
+F0784,Burley,Liza Torres,San Isidro,4.3
+F0785,Virginia,Carlos Lopez,San Nicolas,1.8
+F0786,Virginia,Miguel Lopez,San Pedro,2.1
+F0787,Native,Sofia Santos,San Vicente,2.9
+F0788,Virginia,Maria Mendoza,San Roque,4.0
+F0789,Native,Maria Cruz,San Antonio,2.7
+F0790,Burley,Maria Flores,Sta. Barbara,3.6
+F0791,Native,Juan Castro,Bagumbayan,2.0
+F0792,Virginia,Pedro Reyes,San Pedro,1.9
+F0793,Burley,Teresa Aquino,San Pedro,3.4
+F0794,Virginia,Ramon Domingo,San Isidro,3.2
+F0795,Native,Paolo Ramos,San Miguel,1.8
+F0796,Native,Juan Ramos,San Vicente,1.0
+F0797,Virginia,Carlos Santos,Sta. Barbara,2.6
+F0798,Virginia,Elena Bautista,San Juan,4.1
+F0799,Burley,Andres Navarro,San Roque,4.6
+F0800,Virginia,Sofia Lopez,Sta. Barbara,2.7
+F0801,Virginia,Elena Lopez,San Miguel,2.6
+F0802,Native,Jose Navarro,Sta. Barbara,4.9
+F0803,Native,Andres Lopez,Bagumbayan,3.4
+F0804,Native,Sofia Ramos,San Juan,1.3
+F0805,Burley,Teresa Navarro,San Roque,4.2
+F0806,Virginia,Teresa Bautista,San Roque,4.5
+F0807,Native,Maria Domingo,San Miguel,1.5
+F0808,Native,Ana Bautista,San Nicolas,1.5
+F0809,Burley,Jose Mendoza,San Roque,4.6
+F0810,Native,Ana Bautista,San Juan,1.8
+F0811,Virginia,Paolo Villanueva,San Pedro,4.9
+F0812,Native,Ana Santos,San Roque,2.7
+F0813,Burley,Andres Flores,San Juan,3.5
+F0814,Native,Elena Bautista,Sta. Barbara,4.1
+F0815,Virginia,Elena Lopez,San Roque,2.9
+F0816,Native,Sofia Ramos,Sta. Barbara,2.4
+F0817,Native,Pedro Dela Cruz,San Miguel,4.1
+F0818,Native,Teresa Dela Cruz,San Vicente,4.4
+F0819,Burley,Maria Flores,San Antonio,1.5
+F0820,Native,Ana Dela Cruz,San Nicolas,4.9
+F0821,Virginia,Carmen Santos,San Isidro,4.0
+F0822,Virginia,Miguel Bautista,San Roque,4.4
+F0823,Native,Ana Lopez,San Nicolas,4.4
+F0824,Native,Miguel Bautista,San Vicente,3.0
+F0825,Virginia,Elena Lopez,San Roque,3.1
+F0826,Virginia,Lucia Aquino,San Isidro,3.1
+F0827,Virginia,Elena Torres,San Pedro,1.2
+F0828,Native,Paolo Garcia,Bagumbayan,3.7
+F0829,Native,Pedro Navarro,San Miguel,4.8
+F0830,Native,Andres Navarro,San Antonio,4.2
+F0831,Virginia,Maria Mendoza,San Isidro,1.8
+F0832,Virginia,Liza Castro,San Juan,4.6
+F0833,Virginia,Juan Ramos,San Juan,3.1
+F0834,Native,Paolo Domingo,San Nicolas,2.2
+F0835,Virginia,Juan Castro,San Nicolas,4.0
+F0836,Native,Paolo Lopez,San Juan,1.2
+F0837,Native,Jose Lopez,San Vicente,3.9
+F0838,Virginia,Lucia Villanueva,Bagumbayan,4.0
+F0839,Virginia,Carmen Torres,Sta. Barbara,4.4
+F0840,Native,Paolo Mendoza,San Nicolas,4.2
+F0841,Virginia,Paolo Flores,San Miguel,3.2
+F0842,Virginia,Ana Garcia,San Nicolas,1.2
+F0843,Native,Jose Reyes,San Roque,1.5
+F0844,Native,Liza Domingo,San Roque,2.1
+F0845,Virginia,Andres Aquino,San Miguel,3.4
+F0846,Virginia,Lucia Garcia,San Nicolas,2.8
+F0847,Native,Jose Lopez,San Pedro,3.3
+F0848,Burley,Jose Dela Cruz,San Isidro,3.0
+F0849,Burley,Andres Villanueva,San Miguel,3.0
+F0850,Native,Ana Villanueva,San Vicente,3.3
+F0851,Virginia,Ana Dela Cruz,San Isidro,1.5
+F0852,Virginia,Ana Aquino,San Antonio,2.5
+F0853,Virginia,Miguel Castro,Bagumbayan,2.9
+F0854,Virginia,Ramon Ramos,Sta. Barbara,2.6
+F0855,Native,Ramon Garcia,San Miguel,3.3
+F0856,Virginia,Andres Navarro,San Vicente,1.9
+F0857,Virginia,Jose Reyes,San Nicolas,2.0
+F0858,Native,Maria Lopez,San Vicente,1.6
+F0859,Burley,Lucia Mendoza,San Antonio,3.3
+F0860,Virginia,Paolo Cruz,San Pedro,4.0
+F0861,Burley,Lucia Aquino,San Pedro,1.5
+F0862,Burley,Liza Bautista,San Juan,4.4
+F0863,Burley,Ramon Lopez,San Nicolas,4.0
+F0864,Virginia,Juan Santos,Sta. Barbara,1.5
+F0865,Native,Miguel Dela Cruz,Bagumbayan,2.3
+F0866,Virginia,Carmen Bautista,Bagumbayan,2.1
+F0867,Burley,Teresa Aquino,San Antonio,3.0
+F0868,Native,Pedro Dela Cruz,San Nicolas,4.8
+F0869,Native,Jose Garcia,San Miguel,4.8
+F0870,Burley,Andres Cruz,San Isidro,2.9
+F0871,Burley,Maria Aquino,San Vicente,2.7
+F0872,Virginia,Ramon Ramos,San Pedro,4.1
+F0873,Burley,Elena Lopez,San Juan,2.5
+F0874,Burley,Elena Santos,San Vicente,4.0
+F0875,Burley,Juan Castro,San Roque,2.1
+F0876,Burley,Carmen Cruz,San Pedro,1.9
+F0877,Burley,Ana Aquino,San Pedro,2.8
+F0878,Native,Ramon Mendoza,San Juan,2.8
+F0879,Native,Paolo Navarro,San Vicente,3.8
+F0880,Virginia,Lucia Lopez,San Isidro,1.2
+F0881,Burley,Carlos Bautista,San Roque,3.0
+F0882,Native,Juan Lopez,Bagumbayan,2.5
+F0883,Virginia,Elena Bautista,Sta. Barbara,4.1
+F0884,Native,Ana Garcia,Bagumbayan,1.8
+F0885,Native,Carlos Dela Cruz,San Antonio,2.6
+F0886,Burley,Elena Ramos,San Vicente,2.7
+F0887,Virginia,Maria Domingo,San Miguel,4.9
+F0888,Virginia,Pedro Navarro,San Miguel,3.4
+F0889,Native,Jose Dela Cruz,San Roque,1.1
+F0890,Native,Pedro Dela Cruz,San Antonio,1.7
+F0891,Native,Teresa Torres,Sta. Barbara,2.5
+F0892,Virginia,Ramon Garcia,Sta. Barbara,2.5
+F0893,Burley,Lucia Dela Cruz,San Miguel,3.2
+F0894,Burley,Paolo Bautista,Bagumbayan,1.0
+F0895,Virginia,Maria Castro,San Isidro,3.4
+F0896,Native,Maria Cruz,Sta. Barbara,4.0
+F0897,Virginia,Paolo Flores,San Nicolas,4.2
+F0898,Native,Jose Reyes,Bagumbayan,1.1
+F0899,Native,Ramon Mendoza,Bagumbayan,4.9
+F0900,Virginia,Ramon Mendoza,Sta. Barbara,1.7
+F0901,Burley,Andres Flores,San Miguel,1.8
+F0902,Burley,Andres Domingo,San Antonio,1.4
+F0903,Burley,Juan Navarro,San Miguel,3.2
+F0904,Burley,Jose Ramos,San Isidro,1.9
+F0905,Burley,Paolo Navarro,San Nicolas,3.3
+F0906,Burley,Ramon Navarro,San Miguel,2.9
+F0907,Native,Lucia Cruz,San Antonio,1.8
+F0908,Native,Jose Lopez,San Roque,3.6
+F0909,Native,Miguel Castro,San Nicolas,3.0
+F0910,Virginia,Miguel Mendoza,San Antonio,4.0
+F0911,Virginia,Liza Santos,San Isidro,1.1
+F0912,Burley,Miguel Torres,San Nicolas,1.6
+F0913,Virginia,Miguel Bautista,San Antonio,3.3
+F0914,Virginia,Maria Villanueva,San Vicente,1.2
+F0915,Burley,Ana Mendoza,San Antonio,3.8
+F0916,Native,Juan Ramos,San Antonio,4.3
+F0917,Burley,Pedro Navarro,Sta. Barbara,4.8
+F0918,Virginia,Maria Castro,San Nicolas,3.4
+F0919,Burley,Pedro Santos,Sta. Barbara,4.4
+F0920,Burley,Juan Santos,Sta. Barbara,1.4
+F0921,Burley,Pedro Ramos,San Roque,4.0
+F0922,Virginia,Andres Domingo,Sta. Barbara,3.7
+F0923,Virginia,Teresa Ramos,San Antonio,4.5
+F0924,Native,Juan Aquino,San Roque,2.2
+F0925,Virginia,Carlos Domingo,Sta. Barbara,4.6
+F0926,Native,Teresa Dela Cruz,San Antonio,1.6
+F0927,Virginia,Lucia Navarro,San Miguel,4.2
+F0928,Burley,Liza Bautista,San Antonio,3.2
+F0929,Native,Andres Villanueva,San Juan,5.0
+F0930,Burley,Paolo Lopez,Sta. Barbara,3.9
+F0931,Burley,Maria Mendoza,San Antonio,4.7
+F0932,Virginia,Liza Aquino,San Miguel,3.0
+F0933,Virginia,Andres Cruz,San Miguel,3.1
+F0934,Virginia,Teresa Santos,San Miguel,4.7
+F0935,Virginia,Liza Flores,San Nicolas,4.2
+F0936,Virginia,Maria Villanueva,San Miguel,2.0
+F0937,Virginia,Lucia Cruz,San Juan,4.4
+F0938,Burley,Carlos Aquino,San Pedro,2.2
+F0939,Burley,Jose Flores,San Vicente,4.2
+F0940,Virginia,Ana Cruz,Bagumbayan,1.7
+F0941,Native,Teresa Castro,San Roque,3.1
+F0942,Virginia,Elena Dela Cruz,Bagumbayan,1.8
+F0943,Native,Sofia Lopez,Sta. Barbara,3.0
+F0944,Native,Miguel Garcia,San Vicente,3.4
+F0945,Virginia,Paolo Cruz,San Antonio,4.5
+F0946,Burley,Andres Cruz,San Vicente,3.1
+F0947,Burley,Pedro Flores,Bagumbayan,2.9
+F0948,Burley,Maria Bautista,San Vicente,4.9
+F0949,Virginia,Sofia Villanueva,Bagumbayan,2.9
+F0950,Virginia,Ramon Castro,San Vicente,1.8
+F0951,Native,Miguel Garcia,Sta. Barbara,3.8
+F0952,Native,Jose Aquino,San Nicolas,2.7
+F0953,Burley,Pedro Castro,San Isidro,1.6
+F0954,Burley,Juan Aquino,Sta. Barbara,3.6
+F0955,Burley,Ramon Lopez,San Vicente,1.2
+F0956,Burley,Andres Ramos,San Roque,1.9
+F0957,Virginia,Sofia Castro,San Roque,4.5
+F0958,Native,Jose Ramos,San Vicente,4.7
+F0959,Burley,Juan Ramos,Bagumbayan,1.3
+F0960,Burley,Lucia Dela Cruz,San Antonio,1.7
+F0961,Virginia,Andres Garcia,Bagumbayan,1.4
+F0962,Virginia,Pedro Torres,San Vicente,1.9
+F0963,Virginia,Jose Castro,San Miguel,3.5
+F0964,Virginia,Paolo Torres,San Juan,2.1
+F0965,Native,Andres Lopez,San Juan,3.2
+F0966,Burley,Ana Flores,San Vicente,4.9
+F0967,Native,Ana Cruz,San Antonio,4.8
+F0968,Virginia,Jose Aquino,Bagumbayan,3.9
+F0969,Virginia,Ramon Cruz,San Juan,3.1
+F0970,Burley,Pedro Villanueva,San Vicente,3.9
+F0971,Native,Lucia Dela Cruz,San Antonio,1.1
+F0972,Burley,Miguel Reyes,San Miguel,4.5
+F0973,Native,Carlos Mendoza,San Isidro,3.1
+F0974,Burley,Sofia Lopez,San Vicente,4.0
+F0975,Virginia,Juan Garcia,San Juan,4.2
+F0976,Virginia,Teresa Villanueva,San Vicente,2.4
+F0977,Native,Jose Villanueva,San Nicolas,4.4
+F0978,Virginia,Carlos Navarro,San Juan,2.4
+F0979,Virginia,Juan Garcia,San Roque,3.3
+F0980,Native,Ramon Mendoza,San Isidro,3.2
+F0981,Burley,Jose Torres,San Isidro,2.7
+F0982,Virginia,Lucia Santos,San Roque,2.5
+F0983,Native,Andres Lopez,San Roque,1.6
+F0984,Virginia,Juan Reyes,San Juan,2.3
+F0985,Burley,Juan Garcia,Bagumbayan,2.0
+F0986,Virginia,Lucia Aquino,San Miguel,1.7
+F0987,Burley,Ana Mendoza,San Antonio,3.5
+F0988,Native,Carmen Flores,San Roque,3.5
+F0989,Burley,Paolo Lopez,San Isidro,1.5
+F0990,Virginia,Ana Dela Cruz,San Nicolas,4.4
+F0991,Virginia,Ana Dela Cruz,Sta. Barbara,4.9
+F0992,Virginia,Ramon Castro,San Nicolas,2.3
+F0993,Native,Miguel Torres,San Pedro,2.0
+F0994,Virginia,Teresa Navarro,San Juan,2.6
+F0995,Virginia,Lucia Cruz,San Roque,3.5
+F0996,Virginia,Lucia Lopez,Sta. Barbara,4.9
+F0997,Burley,Liza Ramos,San Antonio,3.7
+F0998,Burley,Ana Santos,San Nicolas,1.4
+F0999,Virginia,Ramon Reyes,Bagumbayan,3.0
+F1000,Native,Jose Mendoza,San Nicolas,4.1
